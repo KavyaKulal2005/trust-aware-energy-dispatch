@@ -1,0 +1,14 @@
+
+data:
+  file: data/raw
+  timestamp_col: Time
+  demand_col: NLDC_DEMAND|P
+  expected_frequency: 10s
+  sheet_name: Sheet1
+
+forecasting:
+  lag_steps: [1, 2, 3, 6, 12, 30, 60]
+  train_fraction: 0.70
+  calibration_fraction: 0.15
+  target_coverage: 0.90
+  random_state: 42
